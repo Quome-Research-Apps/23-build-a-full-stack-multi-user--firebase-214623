@@ -1,0 +1,1 @@
+{"name": "23-build-a-full-stack-multi-user--firebase-214623", "spec": {"port": 8000, "containers": [{"image": "", "name": "23-build-a-full-stack-multi-user--firebase-214623", "port": 8000, "registry_secret": "benchmarks-docker-credentials"}]}}
